@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 362｜Corner Industrial Dial: keeps the photo and rebuilds its clearest subject, outline and pose as a quietly running device. A huge pale cool-grey dial rises from one lower corner, centre off the frame so only an arc shows, split by fine grey lines into panels of dot-matrix numbers and fine ticks. The subject is a grey line silhouette in a small circle badge beside a slate-grey angled tag, under empty pale grey. A dashed arc carries small circles and a slanted pointer; dark and mid-grey chamfered plates and a concentric button sit below. One signal colour from the photo marks a small frame, a dotted bar, the button centre and a few squares. A short sans-serif status line, dot-matrix readings and a percentage sit on the tag. Chinese is simplified. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-362 or asks for a corner industrial dial from a photo.",
+  "short_description": "角落仪表盘：浅灰圆盘从下方一角斜斜升起，主体收成徽章里的灰色线描剪影",
+  "zh-CN": {
+    "name": "角落仪表盘",
+    "tagline": "把照片里最能认出的主体收成灰色线描徽章，放在从下方一角斜斜升起的浅灰圆盘上。",
+    "look": "上半张仍是原照片，主体的身份、结构、姿态、质感和光色都留着，只略微调色，不另加字。下半张把最能认出的主体、轮廓、结构、姿态和关系收成一台安静运转的设备：一块巨大的浅冷灰圆盘从画面下方一角斜斜升起，圆心在画框外，只露出一段圆弧，盘面用细灰线分成几块切角面板，排着巨大的圆点点阵数字和细刻度；人、动物、建筑和器物都收成细线小圆徽章里的灰色线描剪影，旁边一块深石板灰的斜切进度标签。圆盘外有一条细虚线弧，挂着小圆圈和斜伸的细指针，盘下叠着深灰与中灰的厚重切角板块，底部一个同心圆按钮，上方留大片浅冷灰空白，任何部分都不挨到画面正中，圆盘只露一角。醒目色只从照片里挑一种最像信号灯的颜色，用在一个小框、一条点状进度条、按钮圆心和几个小方块上；标签用细小的无衬线字写一行档案式的设备状态，再配几组点阵读数和一个进度百分比，中文用简体，不念画里东西的名字。",
+    "traits": [
+      "从下方一角斜斜升起的浅灰圆盘",
+      "细灰线与圆点点阵数字",
+      "徽章里的灰色线描剪影",
+      "上方大片浅冷灰空白",
+      "一处信号灯颜色",
+      "档案式设备状态短句"
+    ],
+    "good": [
+      "轮廓清楚的单人、动物、建筑或器物：骑车的人、低头的牛、一座灯塔、一把喷壶",
+      "背景乱、主体小或构图差的照片，环境会被删掉，主体收成线描剪影放进徽章",
+      "可以收成一台安静设备的单个东西：一艘帆船、一辆单车、一把椅子、一棵孤树"
+    ],
+    "poor": [
+      "必须把整条街、整片风景或好几个同等主体都画出来的照片，这里只留一个单体",
+      "想保住毛发、五官、零件等细部的照片，这里只留几块大形和一两处结构",
+      "想让圆盘完整居中、把主体画成照片或彩色插画、或把上方空白填满的需求"
+    ]
+  },
+  "en": {
+    "name": "Corner Industrial Dial",
+    "tagline": "Turns the subject of a photo into a grey line badge on a pale dial rising from one lower corner.",
+    "look": "The upper half stays the photograph, with the subject's identity, structure, pose, texture and light kept and no words added. Below, the most recognisable subject, outline, structure, pose and relationship become a quietly running device: a huge pale cool-grey disc rises at a slant from one lower corner, its centre off the frame so only an arc shows, fine grey lines divide the face into chamfered panels of large dot-matrix numbers and fine ticks, and the person, animal, building or object is reduced to a grey line silhouette inside a small fine-line circle badge, with a dark slate-grey angled progress tag beside it. A fine dashed arc outside the disc carries small circles and a slanted pointer, thick dark-grey and mid-grey chamfered plates stack under the disc, a concentric button sits at the bottom, and a wide pale cool-grey field stays empty above, with nothing touching the midline and only a corner of the dial showing. One signal colour, the hue in the photo closest to a signal light, is used only on a small frame, a dotted progress bar, the button centre and a few small squares; the tag carries one short archival device-status line in small sans-serif, plus dot-matrix readings and a progress percentage, Chinese in simplified characters, and the line does not name the thing in the picture.",
+    "traits": [
+      "Pale dial rising from a lower corner",
+      "Fine grey lines and dot-matrix numbers",
+      "Grey line silhouette in a circle badge",
+      "Wide pale cool-grey field above",
+      "One signal-light colour",
+      "Short archival status line"
+    ],
+    "good": [
+      "A single person, animal, building or object with a clear outline: someone on a bicycle, a cow with its head down, a lighthouse, a watering can",
+      "Photos with a messy background, a small subject or a weak layout, which lose the setting and keep a line silhouette in the badge",
+      "One thing that can sit as a quietly running device: a sailboat, a bicycle, a chair, a lone tree"
+    ],
+    "poor": [
+      "Photos that need a whole street, a whole landscape or several equal subjects drawn, since only one object is kept",
+      "Photos where fur, facial features or mechanical parts must stay detailed, since only a few large shapes and one or two structural marks remain",
+      "Requests for a whole dial centred on the page, the subject as a photograph or a colour illustration, or the upper field filled in"
+    ]
+  },
+  "ja": {
+    "name": "隅の計器盤",
+    "tagline": "写真でいちばん分かる主体を灰色の線描バッジにし、下の一角から斜めに立ち上がる淡い円盤に載せます。",
+    "look": "上半分は元の写真のまま、主体の身元、構造、姿勢、質感、光と色を残し、色だけをわずかに整え、文字は足しません。下半分は、いちばん見分けのつく主体、輪郭、構造、姿勢、関係を静かに動く一台の装置にし、淡い冷たい灰色の大きな円盤を画面下の一角から斜めに立ち上げ、中心は枠の外で弧だけを見せ、細い灰色の線で盤面を数枚の面取りパネルに分け、大きなドットの数字と細い目盛りを並べ、人や動物、建物、器物は細い線の小さな円形バッジの中の灰色の線描にして、脇に暗いスレートグレーの斜めの進捗ラベルを付けます。円盤の外には細い破線の弧と小さな円と斜めの細い針があり、下には濃い灰色と中間の灰色の厚い面取り板が重なり、底に同心円のボタンがあり、上は淡い冷たい灰色の広い余白で、どれも画面の中央に触れず、円盤は一角だけです。目立つ色は写真の中で信号灯にいちばん近い一色だけで、小さな枠と点線の進捗バーとボタンの中心といくつかの小さな四角に使い、ラベルには細いサンセリフで記録のような装置の状態を一行書き、ドットの数値と進捗の百分率を添え、中国語は簡体字で、画の中のものの名前は呼びません。",
+    "traits": [
+      "下の一角から斜めに立ち上がる淡い円盤",
+      "細い灰色の線とドットの数字",
+      "円形バッジの中の灰色の線描",
+      "上の広い淡い灰色の余白",
+      "信号灯のような一色",
+      "記録のような状態の一行"
+    ],
+    "good": [
+      "輪郭がはっきりした一人、一頭、一つの建物や器物：自転車の人、うつむく牛、灯台、じょうろ",
+      "背景が散らかっている、主体が小さい、構図が弱い写真（周囲を外し、線描にしてバッジに入れます）",
+      "静かに動く装置として置ける一つのもの：帆船、自転車、椅子、一本の木"
+    ],
+    "poor": [
+      "通り全体、風景全体、同じくらい目立つものがいくつも必要な写真（一つだけ残します）",
+      "毛並み、顔の細部、部品の細かい描写を残したい写真（大きな形と構造が一、二か所だけになります）",
+      "円盤を全部出して中央に置く、主体を写真や色つきの挿絵にする、上の余白を埋めたい場合"
+    ]
+  },
+  "ko": {
+    "name": "모서리 계기판",
+    "tagline": "사진에서 가장 알아보기 쉬운 주체를 회색 선 배지로 줄여, 아래 한쪽 모서리에서 비스듬히 올라오는 옅은 원반 위에 놓습니다.",
+    "look": "위쪽은 원래 사진으로, 주체의 정체와 구조, 자세, 질감, 빛과 색은 그대로 두고 색만 살짝 다듬으며 글자는 더하지 않습니다. 아래쪽은 가장 알아보기 쉬운 주체와 윤곽, 구조, 자세, 관계를 조용히 돌아가는 장치로 만들고, 아주 큰 옅은 차가운 회색 원반이 화면 아래 한쪽 모서리에서 비스듬히 올라오며 중심은 틀 밖에 있어 호만 보이고, 면은 가는 회색 선으로 모깎기 패널 몇 개로 나뉘어 큰 점 숫자와 가는 눈금이 놓이며, 사람, 동물, 건물, 물건은 가는 선의 작은 원형 배지 안 회색 선 실루엣이 되고 옆에 어두운 슬레이트 회색의 비스듬한 진행 딱지가 붙습니다. 원반 바깥의 가는 점선 호에는 작은 원과 비스듬한 바늘이 달리고, 아래에는 짙은 회색과 중간 회색의 두꺼운 모깎기 판이 겹치며 바닥에 동심원 버튼이 있고, 위는 넓은 옅은 회색 여백이며 어떤 부분도 화면 한가운데에 닿지 않고 원반은 한쪽 모서리만 드러냅니다. 눈에 띄는 색은 사진에서 신호등에 가장 가까운 한 가지뿐이고 작은 테두리, 점선 진행 막대, 버튼 중심, 작은 네모 몇 개에만 쓰며, 딱지에는 가는 산세리프로 기록처럼 장치 상태 한 줄을 쓰고 점 숫자와 진행 백분율을 붙이고, 중국어는 간체이며 그림 속 것의 이름은 부르지 않습니다.",
+    "traits": [
+      "아래 모서리에서 비스듬히 올라오는 옅은 원반",
+      "가는 회색 선과 점 숫자",
+      "원형 배지 안의 회색 선 실루엣",
+      "위의 넓은 옅은 회색 여백",
+      "신호등 같은 한 가지 색",
+      "기록처럼 쓴 상태 한 줄"
+    ],
+    "good": [
+      "윤곽이 분명한 한 사람, 한 마리, 건물이나 물건: 자전거 탄 사람, 고개 숙인 소, 등대, 물뿌리개",
+      "배경이 어수선하거나 주체가 작거나 구도가 약한 사진(주변은 빼고 선 실루엣으로 배지에 넣습니다)",
+      "조용히 돌아가는 장치로 둘 수 있는 하나: 돛단배, 자전거, 의자, 외로운 나무"
+    ],
+    "poor": [
+      "거리 전체, 풍경 전체, 똑같은 주체 여러 개를 모두 그려야 하는 사진(하나만 남깁니다)",
+      "털, 얼굴의 세부, 부품의 세부를 지켜야 하는 사진(큰 형태 몇 개와 구조 한두 곳만 남습니다)",
+      "원반을 통째로 가운데 두거나, 주체를 사진이나 색채 삽화로 그리거나, 위 여백을 채우려는 경우"
+    ]
+  },
+  "ar": {
+    "name": "عداد الزاوية",
+    "tagline": "يحوّل أوضح عنصر في الصورة إلى شارة بخط رمادي على قرص فاتح يرتفع مائلاً من زاوية سفلية.",
+    "look": "يبقى النصف العلوي الصورة نفسها، بهوية العنصر وبنيته ووضعه وملمسه وضوئه وألوانه، مع تعديل لوني خفيف ومن دون كلمات مضافة. في النصف السفلي يُعاد بناء أوضح عنصر ومحيطه وبنيته ووضعه وعلاقته كجهاز يعمل بهدوء: قرص رمادي بارد فاتح ضخم يرتفع مائلاً من زاوية سفلية، ومركزه خارج الإطار فلا يظهر منه إلا قوس، وتقسمه خطوط رمادية دقيقة إلى بضع لوحات مشطوفة تحمل أرقاماً كبيرة بمصفوفة نقطية وعلامات تدريج دقيقة، ويُختزل الشخص أو الحيوان أو المبنى أو الشيء إلى ظل بخط رمادي داخل شارة دائرية صغيرة، وإلى جوارها بطاقة تقدم مشطوفة بلون رمادي أردوازي داكن. خارج القرص قوس متقطع دقيق يحمل دوائر صغيرة ومؤشراً مائلاً، وتتراكب تحته ألواح سميكة مشطوفة بلون رمادي داكن ومتوسط، وفي الأسفل زر ذو دوائر متحدة المركز، وفوق ذلك فراغ واسع بلون رمادي بارد فاتح، لا يمس شيء منتصف الصورة، ولا يظهر من القرص إلا زاوية. اللون البارز لون واحد من الصورة، الأقرب إلى ضوء إشارة، ويُستخدم في إطار صغير وشريط تقدم منقوط ومركز الزر وبضعة مربعات صغيرة فقط. على البطاقة سطر قصير بحرف غير مذيل يعلّق على حالة الجهاز كسجل، مع قراءات نقطية ونسبة تقدم، والصينية بالمبسّطة، والسطر لا يسمّي ما في الصورة.",
+    "traits": [
+      "قرص فاتح يرتفع من زاوية سفلية",
+      "خطوط رمادية دقيقة وأرقام نقطية",
+      "ظل بخط رمادي داخل شارة دائرية",
+      "فراغ واسع رمادي فاتح في الأعلى",
+      "لون واحد كلون إشارة",
+      "سطر قصير عن حالة الجهاز"
+    ],
+    "good": [
+      "شخص أو حيوان أو مبنى أو شيء واحد بمحيط واضح: راكب دراجة، بقرة خافضة رأسها، منارة، مرشّ ماء",
+      "صور بخلفية فوضوية أو بعنصر صغير أو بتكوين ضعيف، إذ تُحذف البيئة ويبقى الظل الخطّي داخل الشارة",
+      "شيء واحد يمكن أن يصبح جهازاً يعمل بهدوء: قارب شراعي، دراجة، كرسي، شجرة منفردة"
+    ],
+    "poor": [
+      "صور تستلزم شارعاً كاملاً أو منظراً كاملاً أو عدة عناصر متساوية الأهمية، إذ يُبقى عنصر واحد",
+      "صور يجب أن يبقى فيها الفرو أو ملامح الوجه أو قطع الآلة بالتفصيل، إذ تبقى أشكال كبيرة وعلامة بنية أو اثنتان",
+      "طلب قرص كامل في الوسط، أو رسم العنصر كصورة أو كرسم ملوّن، أو ملء الفراغ العلوي"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 362"
+  short_description: "角落仪表盘：浅灰圆盘从下方一角斜斜升起，主体收成徽章里的灰色线描剪影"
+  default_prompt: "Use $xxd-panel-362 to turn my photo into Corner Industrial Dial artwork."
